@@ -415,3 +415,130 @@ even with smallest possible value
 
 
 so yes its is true
+
+_
+
+15.1.4
+graph the inequality x < -y^2 + 4
+on the cartesian coordinate plane.
+
+answer:
+ok so here need to find the root thing first right?
+also the form is x < something so its
+like leaning sideways curve?
+
+y intercept (x=0)
+0 = -y^2 + 4 ->> mult both sides by -1 to get 
+rid of the -y??
+0 = y^2 - 4
+y^2 = 4
+so then
+y = -+sqrt(4)
+y = -+2
+
+x intercept (y=0)
+x = -y^2 + 4
+x = -(0)^2 + 4
+x = 0 + 4
+x = 4
+
+since the sign is x < -y^2
+which isi strict inequality the point is excluded
+and the curve is dashed line
+
+test for
+(0,0)
+x < -y^2 + 4
+0 < 0 + 4
+0 < 4
+
+_
+
+15.1.5
+in this problem we find all k such that
+x^2 - 6x + k > 17 for all values of x
+
+a. if a quadratic in x isgreater than zero for all values x
+then can it have real roots?
+b. how cna you tell wheter or not quadratic has real roots?
+c. use your answers to a and B to find all values
+of k such that x^2 -6x + k > 17 for all values of x
+
+answer:
+a. ok so we have the inequality
+x^2 - 6x + k > 17
+
+this part asks if quadratic in x is greater than zero for all values of x
+then can it have real rots. if its nonnegative then
+the b^2-4ac thing should be nonnegative also right?
+not sure. 
+
+real root is when quadratic equals zero
+ax^2 + bx + c = 0
+if its greater than 0 then output is always positive
+paraola sites above x axis and never tough
+
+b. 
+b^2 - 4ac < 0 ->> no real roots imaginary
+b^2 - 4ac = 0 ->> twin roots
+b^2 - 4ac > 0 ->> two distinct real roots (caneither be same sign)
+
+
+c. subtact both sides by 17
+x^2 - 6x + k > 17 
+x^2 - 6x + k - 17 > 0
+
+a = 1
+b = -6
+c = k - 17
+
+b^2 - 4ac < 0
+(-6)^2 - 4.1.(k-17) < 0
+36 + -4(k-17) < 0
+36 + (-4k+68) < 0
+36 - 4k + 68 < 0
+-4k < -36-68
+-4k < -104
+4k > 104
+k > 26
+
+; ====================================
+
+15.2 BEYOND QUADRATICS
+15.5
+solve the inequality (2x-1)(x+1)(x+7)>0
+by considering what values of x make each factor in the product
+positive
+
+answer:
+yeah notsurehere lets try oneofthe factors
+sowehave 3 factors lets say 
+
+A B C > 0
+what makes them positive
+either all 3 ABC are positive
+two negative and one positive (can be AB or BC or AC negative)
+abc canot all be negative
+
+2x-1 = 0
+2x = 1
+x = 1/2
+
+x+1 = 0
+x = -1
+
+x + 7 = 0
+x = -7
+
+split into 4 zones
+-7 < x < -1 or x > 5
+x E (-7,-1) U (0.5, +inf)
+
+_
+
+15.6
+in this problem we solve the inequality
+(x+3)(1-x)/x-5 >= 0
+remmeber division by 0 is ilegal
+
+answer:
