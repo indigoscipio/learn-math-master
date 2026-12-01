@@ -542,3 +542,117 @@ in this problem we solve the inequality
 remmeber division by 0 is ilegal
 
 answer:
+ok so lets maybe mult each side by  x-5?
+
+or lets start with the division by 0 thing
+if x = 5 then the denominator is 0 so x 
+cannot be exactl 5 right
+
+(x+3)(1-x)/x-5 >= 0
+(x-5)(x+3)(1-x) >= 0(x-5)
+(x-5)(x+3)(1-x) >= 0
+
+sothen we have 3 factors agian right
+now we want >= 5 which means these 3 has to be
+positive or equal zero is fine which means
+
+lets say we have A B C
+- one or of the factor must be 0 (either a or b or c)
+- two factor must be negative and one positive (ab, ac, ab)
+- all of them are positive or all of them zero
+smth like that so we have
+
+x-5 = 0
+x = 5
+
+x+3 = 0
+x = -3
+
+1-x = 0
+-x = -1
+x = 1
+
+so this is like 5 zones right?
+notsure
+
+(x+3)(1-x) / x-5 >= 0
+the 5 is a open circle
+three + or two - and one +
+
+it seems zone 1 and zone 3
+
+_
+
+problem 15.7
+in this poblem we solve the inequality
+2/x-2 - 2/x+3 > -1
+
+a. move all terms to one side and write that side with a
+common denominator 
+b. for what values of x is the numerator positive? for what values of x
+is the denominatorpositive?
+c. solve the inequality
+
+answer:
+a. 
+2/x-2 - 2/x+3 > -1
+so we just mult with the cnomon denom right?
+
+(x-2)(x+3) . (2/x-2 - 2/x+3) > (x-2)(x+3)-1
+2(x+3) - 2(x-2) > (x-2)(x+3)-1
+
+hmm wait notsure if this is the corectmove
+need to find the common denomiator right? its a quadratics
+2x+6 - 2x+4 > x^2 + x - 6
+
+
+ok lets go back
+2/x-2 - 2/x-3 + 1 > 0
+
+2(x+3) - 2(x-2) + (x-2)(x+3) /(x-2)(x+3)
+2x + 6 - 2x + 4 + x^2 + x - 6 / (x-2)(x+3)
+10 + x^2 + x - 6 / (x-2)(x+3)
+x^2 + x + 4 / (x-2)(x+3)
+
+
+so numerator we have
+x^2 + x + 4
+a = 1
+b = 1
+c = 4
+need to test discrimnant positive x > 0
+b^2-4ac > 0
+(1)^2-4.1.4 > 0
+1 - 16 > 0
+-15 > 0 which is false right?
+
+b. for what values of x is the numerator positie
+what values of x is denominator positive
+
+for the numerator
+x^2 + x + 4
+since it open upward and nveer touches zero
+since the discrimant is -15 > 0 which is false
+it gives imaginary right so any number can be positiev?
+
+denomiator we have (x-2)(x+3)
+which is the cutoff point x = 2 and x = -3
+which splits into 3 zones
+
+for the denominator
+x < -3
+-3 < x < 2
+x > 2
+for it to be positive we need the following:
+- both factors are positive
+- both fafctors are negatiev
+- one of the  factors cannot be either positie or one negative
+
+becauset he numerator is always positive
+then the entire fraction is positive whenever the
+donimator is positive
+
+so zone 1 and zone 3 right
+x E (-inf, -3) U (2,+inf)
+or alternatively
+x < -3 or x > 2
