@@ -794,8 +794,146 @@ somaybe mlt both sides by -1 first? sicne wehave
 x-7 and 1-x make the 1-x same as x-7 form
 
 
+-2/(1-x) = -2/-(x-1) = 2/x-1
+so then we have
+1/x-7 + 2x/x-1 - 2 <= 0
+lets mult by the common dnominator
+
+(x-7)(x-1).1/x-7 + (x-7)(x-1).2x/x-1 - (x-7)(x-1)2 >= 0
+x-1 + 2x(x-7) - (x-7)(x-1)2
+
+second one
+2x(x-7) = 2x^2-14x
+
+letsfocus n the 3rdone
+-(x-7)(x-1)2
+(-1)(x-7)(x-1)2
+(-1)(x^2-x-7x+7)2
+(-1)(x^2-8x+7)2
+(-1)(2x^2-16x+14)
+-2x^2+16x-14
+
+sothenwe have
+(x-1) + (2x^2-14x) + (-2x^2+16x-14) >= 0
+x - 1 + 2x^2 - 14x -2x^2 + 16x - 14 >= 0
+2x^2 -2x^2 + 16x - 14x + x - 14 - 1 >= 0
+3x - 15 >= 0
+
+put back dneom
+3(x-5)/(x-7)(x-1) >= 0
+
+ok lets find the cutoffs
+we want postive or zero and its nonstrict inequality
+
+x-5=0
+x = 5
+
+x-7=0
+x=7
+
+x-1=0
+x=1
+
+andweknow the denominator cannot be zero right
+so either the x-7 and x-1 thing cant be zero
+or both cant be zero so its not like undefined?
+
+sothen we have 4 zones
+1. x > 7
+2. 5 < x < 7
+3. 1 < x < 5
+4. 1 < x
+
+sothen x cannot be 7 or x cannot be exactly 1 right
+lets makethe table now, againsince we want this to be 
+positive or zero and since we have 3 factor we want
+let me think
+
+the denominator is x-7 and x-1
+the numerator is x-5
+
+so either both numerator and dnominator is positive
+or numeraotr negative and one of the demoniator negative
+
+     (x-5)  (x-7)   (x-1)      ALL FACTORS MULTIPLIED
+1      +      +       +                +
+2      +      -       +                -
+3      -      -       +                +
+4      -      -       -                -
+
+ok so ithink its zone 1 and 3 here not sure
+so then we have
+
+x > 7 or 1 < x < 5
+butthen since we dont want the exact 7 or 1 thing
+x > 7 or 1 < x <= 5
+
+x E (7,+inf) U (1,5]
+or smth like that, notsure
+
 
 _
 15.3
 the trivial niequality
+
+problem 15.8
+if x is a real number must it be true that x^2 >= 0?
+why or why not
+
+answer:
+yea imnotsurehere
+realnumber isnot imagiary right
+canbe sqrt or irational
+
+question asks must x^2 always zero or positive
+x^2 >= 0
+
+the only thing that makes the equation false iswhen
+x^2 is negative right? so smthlike
+
+x^2 < 0
+butthen if i remmeber anything squard is always positive?
+-3^2 = 9
+3^2 = 9
+
+but zero is fine since 0^2 = 0 right
+and we can acheve 0^2 if x = 0
+
+yeah so 3 cases
+- x > 0
+- x < 0
+- x = 0
+
+because every real number (fracs, irrational sqrts)
+is either positive, negative or zero
+
+there is no real number that can make x^2 negative
+
+_
+
+15.9
+in this problem we prove that for any real numbers a and b
+we have
+
+a^2 + b^2 / 2 >= ab
+
+a. rearrange the proposed inequality to create an equivalent inequality
+that has no fractions, and has all the variables on one side
+b. factor the side of your inequality from part a
+that has the variables. why must the resulting inequality
+always be true?
+c. start with the inequality you produces in part b and preform
+algebra to poduce hte inequality (a^2 + b^2)/2>=ab
+do the steps you perform in this part prove that (a^2+b^2)/2>=ab
+for any real numbers a andb?
+
+_____
+15.10
+in this problem we prove that the sum of any positive real number
+and its reciprocal must be greater than or equal t 2
+a. convert the words into math
+let x be any real number. writie an inequality that is 
+evuivalent to the problem statement
+b. review the steps of the previous problem and try to use them to
+prove the inequality you wrote in part a
 
