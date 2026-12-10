@@ -927,6 +927,47 @@ algebra to poduce hte inequality (a^2 + b^2)/2>=ab
 do the steps you perform in this part prove that (a^2+b^2)/2>=ab
 for any real numbers a andb?
 
+answer:
+a. ok so we have
+
+a^2 + b^2 / 2 >= ab
+lets rearrange so it has no fractions and all variables is on one side
+so mult by 2 fifrst
+2 . a^2 + b^2 / 2 >= 2 . ab
+a^2 + b^2 >= 2ab
+a^2 + b^2 - 2ab >= 0
+a^2 - 2ab + b^2 >= 0
+
+b.
+(a-b)(a-b)
+a^2-ab-ab+b^2
+a^2-2ab+b^2
+
+sothen we have
+
+(a-b)(a-b) >= 0
+the resulting inequality is always be true because
+basicaly we have 2 factor here and they are like twins right
+if a-b is negative then both multiplied will be positive
+nevertheless if a-b is positive then two multiplied willepositive
+also if a-b is zero obth multiplied will still be zero
+
+c. ok let me try this
+not sure how
+(a-b)(a-b) >= 0
+so wehave sometihng liek this right
+im notsure what type of algebra to do here maybe lets just
+set to equal  since we wanna like prove?
+
+ok lets maybe go backwards
+(a-b)(a-b) >= 0 ->> expand
+a^2 - 2ab + b^2 >= 0 
+a^2 + b^2 >= 2ab ->> then divide 2
+a^2 + b^2/2 >= ab
+
+
+
+
 _____
 15.10
 in this problem we prove that the sum of any positive real number
@@ -937,3 +978,142 @@ evuivalent to the problem statement
 b. review the steps of the previous problem and try to use them to
 prove the inequality you wrote in part a
 
+answer:
+a. ok let me try to convert this to math notation
+
+sum of any positive real number
+lets say x is a positive real number
+since its positiev then
+x > 0
+
+and its reciprocal
+reciprocal of x is 1/x right
+
+so then
+since the inequality is greater or equal we have
+x + 1/x >= 2
+
+b. ok notsure here maybe we go backwards again??
+wht dowewanna wanna prove exactly
+ohright sum of any positive real numbe rnad its reciprocal
+yeah notsure maybe lets just get rid of the denominator
+x + 1/x >= 2 ->> mult by x
+x(x+1/x) >= 2x
+x^2 + 1 >= 2x
+x^2 + 1 - 2x >= 0
+x^2 - 2x + 1 >= 0
+
+yeah notsure
+lets try to find the factor maybe
+prod = 1
+sum  = -2
+
+so then we have smth like
+-1 . -1
+
+(x-1)(x-1)
+x^2-x-x+1
+x^2-2x+1 yeah ithink thatsit
+
+so then we have
+(x-1)(x-1) >= 0
+yeah actualy imnotsure how this can helpme prove that
+
+ok so atthestart we
+- mult by x
+- subtract
+- factor
+
+sothen we wanna
+- expand
+- add
+- divide (safe cause x is positive real number)
+
+right, lets try
+(x-1)(x-1) >= 0
+x^2-2x+1 >= 0
+x^2+1 >= 2x
+(x^2+1)/x >= 2
+x + 1/x >= 2
+
+===================================
+TRIVIAL inequality
+x^2 >= 0
+the equality part only holds if x = 0
+===================================
+
+
+
+Exercises
+15.3.1
+write the fist solution to problem 15.10 forwrds
+answer:
+
+ok notsure if haveialready didthispreviously>?
+
+(x-1)(x-1) >= 0
+
+let x be any positive real number 
+sothen we have x > 0
+
+(x-1)^2 >= 0
+because x is a real nmber therefore x-1 is a real number
+and by the rue of the trivia inequality any real nmuber squared 
+is always greater or equal zero
+
+then expand
+x^2-2x+1 >= 0
+add 2x to bothsides since itsstill alowed
+x^2+1 >= 2x
+then divide by x. since x is positive itsalso alowed
+(x^2+1)/x >= 2
+sothen we finally have
+x + 1/x >= 2
+
+_
+
+15.3.2
+a. if x and y are real numbers such that x^2 + y^2 = 0
+then what are x and y?
+
+b. if a,b, and c are real numbers such that
+(a+3)^2 + (b-7)^2 + (c-a)^2 = 0
+
+then what is a+b+c?
+
+answer:
+a. ok so we have x and y whichisboth real numbers
+we wanna find wat are x adn y
+we have the equation
+
+x^2 + y^2 = 0
+since x and y are real numbers then
+x^2 >= 0 and y^2 >= 0 right?
+
+or 
+maybe lets tryto refactor so it forms like the (anythinh)^2 >= 0?
+(x+y)(x-y)
+x^2 - xy + xy -y^2
+x^2-y^2
+actually it doesntwork
+
+or maybejust try
+(x+y)(x+y)
+x^2 + 2xy + y^2
+
+
+x^2 + y^2 = 0
+
+
+
+_
+
+15.3.3
+the arithmetic mean (AM) of tow numbers x and y is
+x+y/2 and their geometric mean (GM) is sqrt(xy)
+
+prove that for any two nonegative numbers the arithmetic mean
+of hte numbers is greater than or equal to the geometirc mean of the
+numbers. this fact is known as the AM-GM inequality
+
+answer:
