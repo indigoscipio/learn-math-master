@@ -1089,22 +1089,43 @@ we have the equation
 x^2 + y^2 = 0
 since x and y are real numbers then
 x^2 >= 0 and y^2 >= 0 right?
-
-or 
-maybe lets tryto refactor so it forms like the (anythinh)^2 >= 0?
-(x+y)(x-y)
-x^2 - xy + xy -y^2
-x^2-y^2
-actually it doesntwork
-
-or maybejust try
-(x+y)(x+y)
-x^2 + 2xy + y^2
+the since that is true two addition will either be 0 or positive also 
 
 
-x^2 + y^2 = 0
+based on the trivial inequality the two temrs can never be negative right
+
+and based on the sum of square
 
 
+
+the only time sum of two square can ever be equal to zero is when both squares ares zero so therefore x^2 + y^2 = 0
+
+so x and y are both zero
+
+b. (a+3)^2 + (b-7)^2 + (c-a)^2 = 0
+and we know a,b, and c are  real numbers
+
+so then 
+(a+3)^2 >= 0
+not sure hre, take sqrt?
+a+3 = 0
+a = -3
+
+
+(b-7)^2 >=0
+b-7 = 0
+b = 7
+
+(c-a)^2 >= 0
+(c-(-3))^2 = 0
+(c+3)^2 = 0
+c = -3
+
+so then putting eveyrhing together
+
+a + b + c
+-3 + 7 - 3
+1
 
 _
 
@@ -1117,3 +1138,142 @@ of hte numbers is greater than or equal to the geometirc mean of the
 numbers. this fact is known as the AM-GM inequality
 
 answer:
+
+ok so let me understnad this first
+we have AM of 2 nums x y which goes like
+and gm also 
+
+AM: x + y / 2
+GM: sqrt(xy)
+
+question asks to prove for any two nonneg numbers
+the arithmetic mean of the numbers is greater than/equal
+to the geometri c mean of the number
+
+so something like
+AM >= GM
+
+x + y / 2 >= sqrt(xy)
+
+yeah imnotsure how/where to start hre, maybe square it?
+wait since the two numbers xy are nonnegative then
+for the RHS its just a two factor being multiplied inside a sqrt
+so then RHS is >= 0 right and it cannot be also negative
+
+and for LHS
+we have two sum then divided by 2
+also the same right since xy nonnegative
+sum of the two >= 0 even wit the 2 denominator
+
+not sure
+
+(x + y / 2)^2 >= sqrt(xy)^2
+
+lets divide into 2
+LHS
+(x + y / 2)^2
+(x+y)^2 / 2^2
+x^2 + 2xy + y^2 / 4
+
+RHS
+xy
+
+so then we have
+x^2 + 2xy + y^2 / 4 >= xy ->> move the xy to LHS
+x^2 + 2xy + y^2 / 4 - xy >= 0
+x^2 + 2xy + y^2 / 4 - 4xy/4 >= 0
+x^2 + 2xy + y^2 - 4xy / 4 >= 0
+x^2 + -2xy + y^2 / 4 >= 0 ->> mult both sides by 4
+x^2 + -2xy + y^2  >= 0 ->> mult both sides by 4
+
+so the LHS it has a form of the square of quadratics right
+(x-y)^2 right or (x-y)(x-y) smthlikethat i think
+
+(x-y)(x-y) >= 0
+(x-y)^2 >= 0
+so by the law of the trival thing, (x-y)^2
+thing can never be negative right
+
+ok now we just need to go forward
+we wanna get to the form x + y / 2 >= qsrt(xy)
+
+we start with
+
+(x-y)^2 >= 0
+first: expand
+
+x^2 - 2xy + y^2 >= 0
+second: divide both sides by 4
+
+x^2 - 2xy + y^2 / 4 >= 0
+
+third: add xy to both sides
+x^2 - 2xy + y^2 / 4 + xy >= xy
+
+then match the denominator on the LHS
+x^2 + 2xy + y^2 / 4 >= xy
+
+fourth: LHS in factored form
+(x+y)^2 / 2^2 >= xy
+(x+y/2)^2 >= xy
+
+then finally put sqrt to both sides
+x + y / 2 >= sqrt(xy)
+
+
+_
+
+quadratic optimization
+one class problem with trivial inequality is particularly
+useful is finding max/min values of quadratic expr
+
+problem 15.11
+a. what is the uppoermost point on the graph of y=-x^2+5x-7? 
+b. what is the largest possible value of -x^2+5x-7, where x is a real number?
+c. what does our solution have to do with the trivial inequality
+
+answer:
+a. yeah imnotsure i remember here
+but we gotta find the vertex form first right?
+since its either the highest/lowest
+
+and the vertex form is like
+
+y = a(x-h)^2 + k or something
+but here we have a  standarf form
+a = -1
+b = 5
+c = -7
+
+let scomplete the squares
+y = -x^2 + 5x - 7
+y = -1(x^2 - 5x) - 7
+
+lets focus on the parenthesis
+we have the pattern (x-h)^2 = x^2 - 2xh + h^2
+we wanna match -2xh = -5x
+-2h = -5
+h = 5/2
+
+so then the constant is (5/2)^2 = 25/4
+
+(x-5/2)^2 = x^2 - 5x + 25/4
+...
+
+
+
+_
+
+problem 15.12
+
+_
+
+problem 15.13
+
+_
+
+problem 15.14
+
+_
+
+problem 15.15
