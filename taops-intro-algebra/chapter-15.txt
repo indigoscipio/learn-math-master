@@ -1258,22 +1258,192 @@ h = 5/2
 so then the constant is (5/2)^2 = 25/4
 
 (x-5/2)^2 = x^2 - 5x + 25/4
-...
 
+so then
+y = -x^2 + 5x - 7
+y = -1(x^2 - 5x) - 7
 
+y = -1(x^2 - 5x + 25/4 - 25/4) - 7
+y = (-x^2 + 5x - 25/4 + 25/4) - 7
+y = (-x^2 + 5x - 25/4) + 25/4 - 7
+y = (-x^2 + 5x - 25/4) + 25/4 - 28/4
+y = (-x^2 + 5x - 25/4) - 3/4
+y = -(x^2 - 5x + 25/4) - 3/4
+y = -(x-5/2)^2 - 3/4
+
+y = a(x-h)^2 + k
+so then
+a = -1
+h = 5/2
+k = -3/4
+
+a.uppermost point is at h,k = (5/2, -3/4)
+b.the hiehgest cordinate is y=-3/4 which is the (k) part in (h,k)
+
+c. by trivial inequality the
+(x-h)^2 >= 0 part
+but then the minus sign flips so
+-(x-h)^2 <= 0
+
+so this part here is either negative or zero
 
 _
 
 problem 15.12
+in this problem we find the smallest possible value of 2x^2+8x-9
+if x is a real number
+a. let y = 2x^2+8x-9
+write this equation in the form of y=a(x-h)^2 + k
+b. use your equation from part a to find real value of x that makes y as small as possible
+what is the minimal value of y?
+
+answer:
+a. ok so we have the equation
+y = 2x^2 + 8x - 9
+not sure here maybe letsj uts get rid of the 2 on the quadratic coeficient?
+
+y = 2(x^2 + 4x) - 9
+focus on the parenteiss
+this is like a perfect square form right
+(x+2)(x-2)
+x^2-4
+wait actually itsnot
+
+(a+b)^2 = a^2 + 2ab + b^2 form ?
+(x+2)(x+2) = x^2+4x+4
+
+sothen we justneed to subtrac the 4 right
+y = 2(x^2 + 4x + 4 - 4) - 9
+y = 2((x+2)^2 - 4) - 9
+y = 2(x+2)^2 - 8 - 9
+y = 2(x+2)^2 - 17
+y = 2(x-(-2))^2 - 17
+
+so then we have
+a=2
+h=-2
+k=-17
+by trivial inequality the
+(x+2)^2 >= 0 for every real number x
+then we mult by 2
+because 2 is positive we can either do positive . posiive
+or positiev . zero in either way it can never be negative right
+so the inequality still holds
+since it can never be negative the floor has to be zero right whichis the minimum value
+
+sowehave
+y = 2(x+2)^2 - 17
+y = 0 - 17
+y = -17
+
+soits -17
 
 _
 
 problem 15.13
+find the largest possible value of -3a^2 - 36a + 2 if a is a real number
+answer:
+
+ok lets factor firstagain like prev
+-3a^2 - 36a + 2
+-3(a^2 + 12a) + 2
+
+focus on the middle we have th form like
+(a+b)^2 = a^2 + 2ab + b^2
+2ab = 12a
+2b = 12
+b = 6
+
+sothen b^2 = 36
+(a+6)^2 = a^2 + 12a + 36 which is the form were looking for
+sowejust need to subtract the 36 right
+
+-3(a^2 + 12a + 36 - 36) + 2
+-3((a+6)^2 - 36) + 2
+-3(a+6)^2 + 108 + 2
+-3(a+6)^2 + 110
+
+so we have fhe form
+-3(a+6)^2 + 110
+where a = -3
+h = -6
+k = 110
+
+applying the trivial inequality
+(a+6)^2 >= 0 so this part can never be negative
+butthen we mlt by -3 atthefront so flip the sign
+-3(a+6)^2 <= 0
+
+so this part is either zero or negative and finaly we have the constant 110
+so add to both sides
+-3(a+6)^2 + 110 <= 110
+
+so basicaly we wanna zero out the firstpart so largest possible is 110
+and this happens when a = -6
 
 _
 
 problem 15.14
+a. let a,b, and c be constants with a > 0
+use the completing the square to write the quadratic ax^2 + bx + c
+in the form a(x-h)^2 = k
+
+b. show the quadratic ax^2 + bx + c reaches its minimum when x = -b/2a
+what if a is negative?
+
+answer:
+a. ok so we have the equation
+ax^2 + bx + c which is the quadratic standard form i think
+
+we wanna use completing the square to tranform into the verte xform
+this is basicaly just like the previous like in terms of steps not sure
+
+ax^2 + bx + c
+a(x^2 + bx/a) + c
+
+focus on the middle term
+(x^2 + bx/a)
+
+so this has the form
+(x+m)^2 = x^2 + 2xm + m^2
+
+2xm = bx/a
+2m = b/a
+m = b/2a
+
+sothen m^2 = (b/2a)^2 = b^2/2^2a^2 = b^2/4a^2
+
+sothen we have the form
+(x+b/2a)^2 = x^2 + bx/a + b^2/4a^2
+
+
+going back, subst
+a(x^2 + bx/a + b^2/4a^2 - b^2/4a^2) + c
+a((x^2 + bx/a + b^2/4a^2) - b^2/4a^2) + c
+a((x+b/2a)^2 - b^2/4a^2) + c
+a(x+b/2a)^2 - a(b^2/4a^2) + c
+a(x + b/2a)^2 - (b^2/4a) + c
+
+b. lets apply trivial inequality thing
+(x + b/2a)^2 >= 0 so this part can never be negative
+
+then we have mult by a and since we know a > 0 its always positive
+a(x + b/2a)^2 >= 0 so this part is either positive or zero
+
+now add the constant thing (-b^2/4a + c)
+a(x + b/2a)^2 + (-b^2/4a + c) >= (-b^2/4a + c)
+when the squared part is zero then wejust have
+(-b^2/4a + c) >= (-b^2/4a + c) so still holds?
+
+if a is negative then flip the inequality
+a(x + b/2a)^2 + (-b^2/4a + c) <= (-b^2/4a + c)
+both hit equality when the (x+b/2a)^2 part equals zero
+for a < 0 because the 
 
 _
 
 problem 15.15
+a. 
+b. 
+c. 
+d. 
