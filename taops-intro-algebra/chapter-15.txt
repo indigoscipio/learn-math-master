@@ -1443,7 +1443,146 @@ for a < 0 because the
 _
 
 problem 15.15
-a. 
-b. 
-c. 
+a. find the smallest possible value of x^2 - 8x + 12
+what value of x makes the quadratic equal this smallest value?
+b. find the roots of x^2 - 8x + 12 = 0
+c. how is the value of x found in part a related to the values of x in part b
+d. suppose the quadratic ax^2 + bx + c where a b and c are constants and a > 0
+has real roots r and s . show that the value of x that minimzes the quadratic
+is the average of r and s.
+
+answer:
+a. ok so we have the quadratic x^2 - 8x + 12
+wanna find smallest value. not sure how to appraoch here
+maybe just factor again or compelte the square thign
+
+x^2 - 8x + 12
+ithink this can be factorable right
+product = 12
+sum = -8
+
+-2 -6
+(x-2)(x-6)
+yeah butthen we cant get to form (something)^2 right so need to be perfect square
+
+lets focus on the middile
+x^2 - 8x + 12
+(a+b)^2 = a^2 + 2ab + b^2
+
+(x-4)(x-4) = x^2 - 8x + 16
+sothen wejustneed the +16
+
+
+x^2 - 8x + 16 - 16 + 12
+(x-4)^2 - 16 + 12
+(x-4)^2 - 4
+
+ok so the (x-4)^2 >= 0 thing guaranteed by trivial inequality
+so its positive or zero and theres no constant factor multiplying only 1
+
+so then we just need to replace
+0 - 4
+sothe minimum value is -4 right
+
+and what makes x quadratic equals to smallest value is when
+the (x-4)^2 thing is zero so when x = 4
+
+b. (x-2)(x-6)
+so the roots are
+x = 2 and x = 6
+
+c. same distnace from 4 to 6
+same distance from 2 to 4
+
+its the average of the two roots
+2 + 6 / 4 = 4
+
 d. 
+ok so we have
+ax^2 + bx + c
+
+a(x-r)(x-s)
+lets focus on the 2 factors
+(x-r)(x-s)
+x^2-xs-xr+rs
+x^2-x(r+s)+rs
+
+then mult with a
+a(x^2-x(r+s)+rs)
+a(x^2)
+ax^2
+
+a(-x(r+s))
+-ax(r+s)
+
+a(rs)
+ars
+
+sothen we have
+
+ax^2 - ax(r+s) + ars
+
+sothen we have
+ax^2 + bx + c = ax^2 - a(r+s)x + ars
+
+bx = -a(r+s)x
+b = -a(r+s)
+-b/a = r+s
+-b/2a = r+s/2
+
+_____
+
+15.17
+if our company sells video game for $20
+well sell 10000 copies of it
+for every dollar we raise the prie of the game we will sell 100 fwer copies
+in this problem we determine at what price should we sell the game to maximize
+revenue we receive from selling the game
+a. let x be the number of dolars we raise the price and y be the total revenue
+w receive. write an equation relating x and y
+b. how does understanding how to graph quadratic help us find amount we mut raise
+the price to maximize the revenue
+c.at what price should we sell the videogame
+
+anwer:
+ok so the company sells a video game cd or smt
+for $20 and it sells
+waiti ts planning to sell 10000copies of it 
+to they are expecting for like a 20*10000 = $200000 gross revenue right
+
+so my understanding every dollar they raise the price they sell 100 fewer
+so then if the price is 
+$21 -> 9900
+$22 -> 10000-100 = 9800
+$23 -> 9700
+etc so its proportional to the price
+
+so the question ask to maximize revenue
+a. x = num of $$ we raise the price
+y = total revenue
+
+so then we have sometihng like
+price of video game = total revenue
+20+0 = 10000*(20+0) -> 20 = 200000
+20+1 = 10000-(1*100)*(20+1)
+>> 21 = 10000-100 * 21 >> 21 = 207900
+20+2 = 10000-(2*100)*(20+2)
+>> 22 = 9800*22 >> 22 = 215600
+
+yeah somethingliket his right for the pattern
+so x = whatever original price is + the amount increase
+price = 20 + x
+and y = (10000-100x) . (20+x)
+
+b. yeah im not sure about the b part, i think it helps cause quadratic is like curved right? and the chart always helps to visualize.
+
+
+
+then depending on which direction itlike curve itcan like mirror go up or down right? and we can find like optimal point in either top or bottom so those are the vertex points right? so the vertex can help with the extreme values?
+
+x coord = dollar raise that maximize revenu
+y coord = the maximum revenue price
+
+c. lets find the selling price
+
+since we alreadyknow the y just mult i guess?
