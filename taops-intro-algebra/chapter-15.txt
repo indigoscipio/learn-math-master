@@ -2060,6 +2060,191 @@ so then we have 3 zones right
 
 since we want strictly positive here it seems zones 1 and 3 satisfy right
 
-so then t > 1 or -2 < t < 1
-x E (1,inf) U (-2,1)
+so then t > 1 or t < -2
+t E (1,inf) U (-inf,-2)
 or something like that, not sure
+
+_
+
+15.24
+suppose
+6/x-5 >= 5/x-3
+
+a. whats wrong with this solutiion:
+cross multiplying gives
+6(x-3) >= 5(x-5)
+expanding both sides gives 6x - 18 >= 5x - 25
+solving this inequality gives x >= -7 so the values of x that satisfy
+the original inequality are x >= -7
+
+b. solve the inequality
+6/x-5 >= 5/x-3
+
+answer:
+
+a. ok let me thnkg here
+ithini the first few steps are corect right until the 6x-18 part??
+
+so when we have
+6x - 18 >= 5x - 25 instead of solving actual for x we do likethis right
+x + 7 >= 0
+
+wait imnotsure here usualy ibuild like table and find the cutof points
+so the cutoff point is -7 so theres like 2 zones right?
+x < -7 and x > -7
+
+or maybe shodlnt' cross mult in the first place?
+yeah os ithink the mistake here instead of solving for x directly need to find
+
+
+ok so if we use x = 4
+then we'd have 6/-1 >= 5/1
+-6 >= 5 whichis falseright
+ it messes up with the sign and that cuaes the inequality to be false
+
+ at x=4, wed make (4-5)(4-3) -> (-1)(1) -> negative
+
+b. 
+instead of multiplying just subtract
+
+6/x-5 - 5/x-3 >= 0
+keep the denominator as is
+6(x-3) - 5(x-5) / (x-5)(x-3)
+6x-18 - 5x+25 / (x-5)(x-3)
+(x+7) / (x-5) (x-3) >= 0
+
+ok so then we have smthlike this right so 3 factors
+1 on the numerator 2 on the denominator
+
+forthe cutoff points
+x+7 = 0
+x = -7
+
+x-5 = 0
+x = 5
+
+x-3 = 0
+x = 3
+
+sothen thereslike 4 zone right
+1. x > 5
+2. 3 < x < 5 
+3. -7 < x < 3 
+4. x < -7
+
+   (x+7)(x-5)(x-3) ALL FACTS COMBINED(1 num, 2 denom)
+1.   +    +    +          +
+2.   +    +    +          +
+3.   +    -    -          +
+4.   -    -    -          -
+
+ok if imnotmistaken since we want nonstrict positive
+then its zones 1,2,3? notsure
+
+plug in x=4
+(11) / (-1) (1) >= 0
+-11 >= 0
+
+sinec zone 2 does not belong when x=4 so then its zones 1 and 3
+so then we have
+
+x > 5 or -7 < x < 3
+x E (5, inf) U (-7,3)
+
+since we want nonstrict positive and
+we dont want when x=5 or when x = 3 to make  undefined right
+so then its smth like
+x E (5, inf) U [-7,3)...
+notsure
+
+ _
+
+ 15.26
+ determine wheter each of the following statements is true or flase
+ if its tru explain why
+ if its false proide example why its false
+
+a. for all real numbers x, we have x^2 + 10x + 25 > 0
+b. for all real numbers x, we have x^2 + 10x + 25 >= 0
+c. eveyr quadratic of the form ax^2 + bx + c with a does not equal 0
+has either a maximum or minimum value
+d. for any real constants a does not equal 0, b, and c, there exists
+a real number x satisfying ax^2 + bx + c >= 0
+
+answer:
+a. ok so we have like a perfect square right if we factor it
+
+(x+5)(x+5) > 0
+if we have x = -5 then that would be
+(-5+5)(-5+5) > 0
+(0)(0) > 0
+0 > 0
+
+so this is false statement
+
+b. this one is true
+also can continue from the previous
+(x+5)(x+5) >= 0
+(x+5)^2 >= 0
+
+can also use the trivial inequality thing her eright
+where (anything)^2 >= 0 is true
+
+c. ok so if we have quadratic wit the standard form
+ax2 + bx + c where a dne 0
+
+has either max/min value
+notsure what that means here
+
+maybe lets try factor again?
+or complete the square/ not sure
+
+ax^2 + bx + c 
+a(x^2 + bx/a) + c 
+
+yeah lets comlete the square thing here
+x^2 + bx/a
+
+(x+k)^2 = x^2 + 2kx + k^2
+2kx = bx/a
+2k = b/a
+k = b/2a
+
+so we need (b/2a)^2 right to complete it whi hcis
+b^2/4a^2
+
+sothen we have
+(x+b/2a)^2 = x^2 + bx/a + b^2/4a^2
+
+go back
+a(x^2 + bx/a) + c 
+a(x^2 + bx/a + b^2/4a^2 - b^2/4a^2) + c 
+a((x+b/2a)^2 - b^2/4a^2) + c 
+
+lets distribute the a here
+( a(x+b/2a)^2 - ab^2/4a^2 ) + c 
+( a(x+b/2a)^2 - b^2/4a ) + c 
+a(x+b/2a)^2 - b^2/4a + c 
+
+ok so for the 
+x+b/2a^2 thing by trivial inequality
+it should be >= 0 right
+
+sothen wed have
+a . (positive) - b^2/4a + c
+
+if a is positive then
+a(x+b/2a)^2 would be positive so only the last 2
+
+if a is negative then
+a(x+b/2a)^2 part would be negative
+
+
+d. 
+
+
+
+_
+
+15.27
+prove that a^2 + 4 >= 4a for all real numbers a
