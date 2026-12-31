@@ -2233,18 +2233,168 @@ it should be >= 0 right
 sothen wed have
 a . (positive) - b^2/4a + c
 
-if a is positive then
+when a > 0
 a(x+b/2a)^2 would be positive so only the last 2
 
-if a is negative then
+when a < 0
 a(x+b/2a)^2 part would be negative
 
+so we only have the last 2 terms
+(-b^2/4a + c)
 
-d. 
+floor when  >= 0
+ceiling when <= 0
+
+a(x+b/2a)^2 >= 0
+adding smth positive/zero to the constants (min value)
+
+a(x+b/2a)^2 <= 0
+adding smth negative/zero to constants (max value)
 
 
+yes its true it has a maximum or minimum value
+since a does not equal zero the quadratic temr weneed to get rid of it
+by completing the square and we eventually end up with
+the form a(x+b/2a)^2 - b^2/4a + c
+
+now from here it has two cases depending on a
+a < 0
+thismakes the firstpart negative
+so were only adding zero or negative to the last two constants
+whichmeans thisis the ceiling (maximum value)
+
+a > 0
+thismakes the first parts positive
+so were only adding positive or zero to the constants
+whichmeans this is the floor (minimum value)
+
+
+
+
+d. ok so we have ax^2 + bx + c >= 0
+
+a=-1, b=0, c=5
 
 _
 
 15.27
 prove that a^2 + 4 >= 4a for all real numbers a
+
+answer:
+a^2 + 4 >= 4a
+ok maybe lets rearrange here
+
+a^2 - 4a + 4 >= 0
+lets try to factor maybe
+product = 4
+sum = -4
+
+yeah ithink weneed to complete square thing
+a^2 - 4a + 4
+
+(a-k)^2 = a^2-2ak+k^2
+2ak = 4a
+2k = 4
+k = 2
+
+k^2 = 4
+(-4/2)^2 = 16/4 = 4
+
+sothen the form wouldbe
+(a-2)^2 = a^2 - (2.2.a) + 4 = a^2 - 4a + 4
+
+(a-2)^2 >= 0
+
+cutoff
+a-2 = 0
+a = 2
+
+sothereslike 2 zones here right?
+1. a > 2
+2. a < 2
+
+  (a-2)(a-2)  PRODUCTS
+1.  +    +        + 
+2.  -    -        +
+
+so since we want nonstric tpositive then both zones fulfill right
+a >= 2 or a <= 2
+a E [2,inf) U (-inf,2]
+
+_
+
+15.28
+if (a-2b)^2 + (b-2)^2 = 0 
+and a and b are real
+what is ab?
+
+answer:
+ok so we have
+(a-2b)^2 + (b-2)^2 = 0
+
+so 2 factors added
+and by the  trivial inequality then
+(a-2ab)^2 >= 0 right
+
+and also same with 2nd one
+(b-2)^2 >= 0
+
+and a nad b are real
+so we wanna get those two factors added to be exactly 0 then?
+theonlyway todothat is if those 2 are also equal to 0 right?
+or if they are opposite sign butthen since its trivial inequality cant be negative right
+
+so (a-2b)^2 = 0
+a-2b =0
+a = 2b
+
+(b-2)^2 = 0
+b-2 = 0
+b = 2
+
+sothen 
+a = 2.2
+a = 4
+
+so then ab = 2.4 = 8??
+yeah imnotsure here maybe imwrong
+
+_
+
+15.29
+let p = x^2-6x-13
+if x is real what is the smallest possible value of p?
+what value of x produces this minimum value of p?
+
+answer:
+ok so we want smallest value right so its like the floor thing?
+a > 0 thing or notsure letsjust try
+
+so we have
+x^2 - 6x - 13
+prod = -13
+sum = -6
+1 . 13
+yeah cant factorthis
+maybe complete the squaer?
+
+6/2 = 3
+3^2 = 9
+
+so then we have the form
+(x-3)^2 = x^2 - 6x + 9
+
+x^2 - 6x + 9 - 9 - 13
+(x-3)^2 - 9 - 13
+(x-3)^2 - 22
+
+by the trivial inequality thing hte
+(x-3)^2 >= 0
+
+sothen wedeal with the constant -22 right
+if the (x-3)^2 part is zero then we'd have -22 which is the minimum?
+yeah notsure here
+
+
+(x-3)^2 - 22 >= -22
+so to reach that we need x = 3
